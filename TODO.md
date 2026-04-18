@@ -1,0 +1,1 @@
+# TODO: Fix NLTK stopwords LookupError&#10;&#10;- [x] Step 1: Download stopwords corpus into myenv virtual environment. (Executing in PowerShell...)&#10;- [ ] Step 2: Verify the fix by testing stopwords import.&#10;- [ ] Step 3: Test running affected files (e.g., src/components/jd_data_cleaner.py).
